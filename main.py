@@ -139,6 +139,7 @@ class Bot(discord.Client):
                                        "c.ai>setlink>https:/YourCharacterLinkHere/ - Set character link\n"
                                        "c.ai>go> - Start game with link\n"
                                        "c.ai>ver - Show bot version\n"
+                                       "c.ai>del - delete player from roleplay (only not in roleplay)"
                                        "ans>(Text) - Reply to character ai (Only in Roleplay)"
                                        )
         

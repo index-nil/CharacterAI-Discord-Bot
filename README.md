@@ -60,5 +60,5 @@ c.ai>setlink>https:/YourCharacterLinkHere/ - Set character link<br>
 c.ai>go> - Start game with link<br>
 c.ai>ver - Show bot version<br>
 ans>(Text) - Reply to character ai (Only in Roleplay)<br>
-                
+c.ai>del - delete player from roleplay (only not in roleplay)<br>             
 ***This project is not an official Character.AI product.***
